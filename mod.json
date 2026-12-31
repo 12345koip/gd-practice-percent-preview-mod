@@ -1,5 +1,5 @@
 {
-	"geode": "6.0.0",
+	"geode": "6.2.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
@@ -10,7 +10,8 @@
 	"name": "Practice Percent Preview",
 	"version": "v1.0.0",
 	"developer": "kx_",
-	"description": "Adds your practice mode percentage to level cells",
+	"description": "Shows practice percentage on level cells",
+    "tags": ["offline", "interface"],
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
