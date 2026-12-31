@@ -8,10 +8,13 @@
 	},
 	"id": "kx_.practice-percent-preview",
 	"name": "Practice Percent Preview",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "kx_",
 	"description": "Shows practice percentage on level cells",
     "tags": ["offline", "interface"],
+    "links": {
+        "source": "https://github.com/12345koip/gd-practice-percent-preview-mod"
+    },
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
