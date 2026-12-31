@@ -3,7 +3,7 @@
 
 using namespace geode::prelude;
 
-GJGameLevel* getLocalLevel(GJGameLevel* original) { //locally saved for better progress access
+static GJGameLevel* getLocalLevel(GJGameLevel* original) { //locally saved for better progress access
     auto* manager = GameLevelManager::get();
     const auto levelID = original->m_levelID.value();
     GJGameLevel* localLevel = nullptr;
